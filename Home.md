@@ -1,3 +1,3 @@
 Welcome to the panon-effects wiki!
 
-![](images/glow.webp)
+![glow.webp](images/glow.webp)
